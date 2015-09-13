@@ -23,6 +23,8 @@ This will check the status of your files (whether it is committed or committed) 
 ```
 git add <filename>
 ```
+For example: 
+```git add xbeechat.js```
 
 To add a new file to the git repository you need to add it first.
 You only need to do this once for each file.
@@ -30,6 +32,7 @@ You only need to do this once for each file.
 ```
 git commit -m <message>
 ```
+For example: ```git commit -m "Aha"```
 This command will commit any changes made in any files to your local repository (NOT ONLINE git repository)
 The message should be about what changes you have made in the files.
 
